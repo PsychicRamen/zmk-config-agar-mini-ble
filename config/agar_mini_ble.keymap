@@ -10,7 +10,7 @@
 #include <dt-bindings/zmk/keys.h>
 
 &lt {
-    tapping-term-ms = <125>;
+    tapping-term-ms = <180>;
     hold-trigger-key-positions = <>;
     hold-trigger-on-release;
     flavor = "tap-preferred";
@@ -18,7 +18,7 @@
 };
 
 &mt {
-    tapping-term-ms = <125>;
+    tapping-term-ms = <180>;
     flavor = "tap-preferred";
     hold-trigger-key-positions = <>;
 };
