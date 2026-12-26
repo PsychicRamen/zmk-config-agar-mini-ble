@@ -52,6 +52,9 @@
         Caps {
             bindings = <&kp CAPS>;
             key-positions = <25 35>;
+            layers = <0>;
+            timeout-ms = <100>;
+            require-prior-idle-ms = <100>;
         };
     };
 
