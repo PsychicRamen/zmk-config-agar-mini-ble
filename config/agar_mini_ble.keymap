@@ -41,7 +41,7 @@
     combos {
         compatible = "zmk,combos";
 
-        printscreen {
+        Printscreen {
             bindings = <&kp PRINTSCREEN>;
             key-positions = <0 1>;
             timeout-ms = <100>;
