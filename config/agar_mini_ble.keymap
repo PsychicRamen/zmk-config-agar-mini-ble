@@ -10,17 +10,11 @@
 #include <dt-bindings/zmk/keys.h>
 
 &lt {
-    tapping-term-ms = <180>;
+    tapping-term-ms = <150>;
     hold-trigger-key-positions = <>;
     hold-trigger-on-release;
     flavor = "tap-preferred";
     bindings = <&mo>, <&kp>;
-};
-
-&mt {
-    tapping-term-ms = <180>;
-    flavor = "tap-preferred";
-    hold-trigger-key-positions = <>;
 };
 
 / {
@@ -44,8 +38,8 @@
         Printscreen {
             bindings = <&kp PRINTSCREEN>;
             key-positions = <0 1>;
-            timeout-ms = <75>;
-            require-prior-idle-ms = <75>;
+            timeout-ms = <100>;
+            require-prior-idle-ms = <100>;
             layers = <0>;
         };
 
