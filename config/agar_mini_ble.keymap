@@ -48,6 +48,11 @@
             require-prior-idle-ms = <100>;
             layers = <0>;
         };
+
+        Caps {
+            bindings = <&kp CAPS>;
+            key-positions = <25 35>;
+        };
     };
 
     keymap {
@@ -66,7 +71,7 @@
             bindings = <
 &kp RA(UP)  &kp RA(RIGHT)  &kp HOME  &kp UP    &kp END    &kp PG_UP  &trans  &trans  &trans  &trans  &trans  &trans  &trans
 &kp F2      &kp RA(LEFT)   &kp LEFT  &kp DOWN  &kp RIGHT  &kp PG_DN  &trans  &trans  &trans  &trans  &trans  &trans
-&kp CAPS    &trans         &trans    &trans    &trans     &trans     &trans  &trans  &trans  &trans  &trans  &trans
+&kp F4      &trans         &trans    &trans    &trans     &trans     &trans  &trans  &trans  &trans  &trans  &trans
             &trans         &trans              &trans                                        &trans  &trans
             >;
         };
