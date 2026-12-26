@@ -44,8 +44,8 @@
         Printscreen {
             bindings = <&kp PRINTSCREEN>;
             key-positions = <0 1>;
-            timeout-ms = <100>;
-            require-prior-idle-ms = <100>;
+            timeout-ms = <75>;
+            require-prior-idle-ms = <75>;
             layers = <0>;
         };
 
@@ -53,8 +53,8 @@
             bindings = <&kp CAPS>;
             key-positions = <25 35>;
             layers = <0>;
-            timeout-ms = <100>;
-            require-prior-idle-ms = <100>;
+            timeout-ms = <75>;
+            require-prior-idle-ms = <75>;
         };
     };
 
