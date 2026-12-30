@@ -123,3 +123,6 @@
         };
     };
 };
+
+# 修飾キーを通常キーより後に離す（ChromeのAltメニュー誤爆対策）
+CONFIG_ZMK_HID_SEPARATE_MOD_RELEASE_REPORT=y
