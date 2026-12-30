@@ -13,12 +13,16 @@
     tapping-term-ms = <150>;
     flavor = "tap-preferred";
     bindings = <&mo>, <&kp>;
+
+    quick-tap-ms = <0>;
 };
 
 &mt {
     tapping-term-ms = <150>;
     flavor = "tap-preferred";
     bindings = <&kp>, <&kp>;
+
+    quick-tap-ms = <0>;
 };
 
 / {
