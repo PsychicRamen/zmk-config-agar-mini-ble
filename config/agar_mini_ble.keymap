@@ -18,6 +18,12 @@
     quick-tap-ms = <0>;
 };
 
+&mt {
+    tapping-term-ms = <150>;
+    quick-tap-ms = <0>;
+    flavor = "balanced";
+};
+
 / {
     behaviors {
         hmr: hmr {
