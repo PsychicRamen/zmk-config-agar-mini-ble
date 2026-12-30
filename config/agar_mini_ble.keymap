@@ -10,8 +10,7 @@
 #include <dt-bindings/zmk/keys.h>
 
 &lt {
-    tapping-term-ms = <175>;
-    hold-trigger-on-release;
+    tapping-term-ms = <150>;
     flavor = "balanced";
     bindings = <&mo>, <&kp>;
 
