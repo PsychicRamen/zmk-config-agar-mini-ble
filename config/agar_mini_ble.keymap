@@ -70,8 +70,8 @@
 
         layer_1 {
             bindings = <
-&kp RA(UP)  &kp RA(RIGHT)  &kp HOME  &kp UP    &kp END    &kp PG_UP  &trans  &trans  &trans  &trans  &trans  &trans     &trans
-&kp F2      &kp RA(LEFT)   &kp LEFT  &kp DOWN  &kp RIGHT  &kp PG_DN  &trans  &trans  &trans  &trans  &trans  &kp ENTER
+&kp RA(UP)  &kp RA(RIGHT)  &kp HOME  &kp UP    &kp END    &kp PG_UP  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&kp F2      &kp RA(LEFT)   &kp LEFT  &kp DOWN  &kp RIGHT  &kp PG_DN  &trans  &trans  &trans  &trans  &trans  &trans
 &kp F4      &trans         &trans    &trans    &trans     &trans     &trans  &trans  &trans  &trans  &trans  &trans
             &trans         &trans              &trans                                        &trans  &trans
             >;
@@ -79,10 +79,10 @@
 
         layer_2 {
             bindings = <
-&kp ESC  &trans  &trans  &trans  &trans  &trans  &kp KP_ASTERISK  &kp KP_N7  &kp KP_N8  &kp KP_N9  &kp KP_PLUS   &kp SEMI   &kp DEL
-&kp TAB  &trans  &trans  &trans  &trans  &trans  &kp KP_DIVIDE    &kp KP_N4  &kp KP_N5  &kp KP_N6  &kp KP_MINUS  &trans
-&trans   &trans  &trans  &trans  &trans  &trans  &kp KP_N0        &kp KP_N1  &kp KP_N2  &kp KP_N3  &kp KP_EQUAL  &kp K_APP
-         &trans  &trans          &trans                                                 &trans     &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &kp KP_ASTERISK  &kp KP_N7  &kp KP_N8  &kp KP_N9  &kp KP_PLUS   &kp SEMI   &kp DEL
+&trans  &trans  &trans  &trans  &trans  &trans  &kp KP_DIVIDE    &kp KP_N4  &kp KP_N5  &kp KP_N6  &kp KP_MINUS  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &kp KP_N0        &kp KP_N1  &kp KP_N2  &kp KP_N3  &kp KP_EQUAL  &kp K_APP
+        &trans  &trans          &trans                                                 &trans     &trans
             >;
         };
 
