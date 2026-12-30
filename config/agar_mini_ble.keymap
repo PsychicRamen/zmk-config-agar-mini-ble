@@ -108,7 +108,7 @@
             bindings = <
 &trans  &trans  &trans  &trans  &trans           &trans  &trans  &kp RC(KP_N1)    &kp RC(KP_N9)  &trans  &trans     &trans     &kp RA(F4)
 &trans  &trans  &trans  &trans  &trans           &trans  &trans  &kp RC(RS(TAB))  &kp RC(TAB)    &trans  &trans     &kp F12
-&trans  &trans  &trans  &trans  &trans           &trans  &trans  &kp RC(PG_UP)    &kp RC(PG_DN)  &trans  &lt 7 F11  &kp RG(L)
+&trans  &trans  &trans  &trans  &trans           &trans  &trans  &kp RC(PG_UP)    &kp RC(PG_DN)  &trans  &lt 6 F11  &kp RG(L)
         &trans  &trans          &kp RC(RA(TAB))                                                  &trans  &trans
             >;
         };
