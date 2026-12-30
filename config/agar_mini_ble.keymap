@@ -14,13 +14,14 @@
     flavor = "balanced";
     bindings = <&mo>, <&kp>;
 
-    quick-tap-ms = <100>;
+    quick-tap-ms = <150>;
 };
 
 &mt {
     tapping-term-ms = <150>;
-    quick-tap-ms = <100>;
+    quick-tap-ms = <150>;
     flavor = "balanced";
+    bindings = <&kp>, <&kp>;
 };
 
 / {
