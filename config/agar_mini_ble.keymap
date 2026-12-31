@@ -10,22 +10,40 @@
 #include <dt-bindings/zmk/keys.h>
 
 &lt {
-    tapping-term-ms = <150>;
-    flavor = "tap-preferred";
-    bindings = <&mo>, <&kp>;
-
-    quick-tap-ms = <0>;
+    tapping-term-ms = <200>;
+    quick-tap-ms = <200>;
+    flavor = "balanced";
 };
 
 &mt {
-    tapping-term-ms = <150>;
-    flavor = "tap-preferred";
-    bindings = <&kp>, <&kp>;
-
-    quick-tap-ms = <0>;
+    tapping-term-ms = <180>;
+    quick-tap-ms = <200>;
+    flavor = "balanced";
 };
 
 / {
+    behaviors {
+        lt_l: layer_tap_left {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <220>;
+            bindings = <&mo>, <&kp>;
+            hold-trigger-key-positions = <6 7 8 9 10 11 12 19 20 21 22 23 24 31 32 33 34 35 36 40 41>;
+            hold-trigger-on-release;
+        };
+
+        lt_r: layer_tap_right {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <220>;
+            bindings = <&mo>, <&kp>;
+            hold-trigger-key-positions = <0 1 2 3 4 5 13 14 15 16 17 18 25 26 27 28 29 30 37 38>;
+            hold-trigger-on-release;
+        };
+    };
+
     combos {
         compatible = "zmk,combos";
 
@@ -51,10 +69,10 @@
 
         default_layer {
             bindings = <
-&lt 6 ESC         &kp Q     &kp W    &kp E    &kp R      &kp T  &kp Y  &kp U    &kp I      &kp O    &kp P            &kp COLON        &kp BSPC
-&mt LCTRL TAB     &kp A     &kp S    &lt 4 D  &lt 2 F    &kp G  &kp H  &lt 1 J  &lt 3 K    &kp L    &kp MINUS        &mt RCTRL ENTER
-&mt LSHIFT TILDE  &kp Z     &kp X    &kp C    &kp V      &kp B  &kp N  &kp M    &kp COMMA  &kp DOT  &mt RSHIFT FSLH  &kp RWIN
-                  &kp LALT  &kp F13           &kp SPACE                                    &kp F14  &kp RALT
+&lt 6 ESC         &kp Q     &kp W    &kp E      &kp R      &kp T  &kp Y  &kp U      &kp I      &kp O    &kp P            &kp COLON        &kp BSPC
+&mt LCTRL TAB     &kp A     &kp S    &lt_l 4 D  &lt_l 2 F  &kp G  &kp H  &lt_r 1 J  &lt_r 3 K  &kp L    &kp MINUS        &mt RCTRL ENTER
+&mt LSHIFT TILDE  &kp Z     &kp X    &kp C      &kp V      &kp B  &kp N  &kp M      &kp COMMA  &kp DOT  &mt RSHIFT FSLH  &kp RWIN
+                  &kp LALT  &kp F13             &kp SPACE                                      &kp F14  &kp RALT
             >;
         };
 
