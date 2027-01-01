@@ -11,13 +11,13 @@
 
 &lt {
     tapping-term-ms = <150>;
-    quick-tap-ms = <150>;
+    quick-tap-ms = <0>;
     flavor = "balanced";
 };
 
 &mt {
     tapping-term-ms = <150>;
-    quick-tap-ms = <150>;
+    quick-tap-ms = <0>;
     flavor = "hold-preferred";
 };
 
@@ -57,8 +57,8 @@
             bindings = <&kp CAPS>;
             key-positions = <25 35>;
             layers = <0>;
-            timeout-ms = <75>;
-            require-prior-idle-ms = <75>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <50>;
         };
     };
 
